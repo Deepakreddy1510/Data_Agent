@@ -388,7 +388,8 @@ Before running the project, make sure you have:
 * Python 3.14+
 * PostgreSQL
 * Git
-* Groq API key
+* Groq/Open AI/Claude API key
+
 
 Using a virtual environment is recommended.
 
